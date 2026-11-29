@@ -3,8 +3,8 @@ module code.cloudfoundry.org/policy_client
 go 1.27.3
 
 require (
-	code.cloudfoundry.org/cf-networking-helpers v0.103.0
-	code.cloudfoundry.org/lager/v3 v3.96.0
+	code.cloudfoundry.org/cf-networking-helpers v0.104.0
+	code.cloudfoundry.org/lager/v3 v3.97.0
 	github.com/onsi/ginkgo/v2 v2.34.0
 	github.com/onsi/gomega v1.44.0
 )
@@ -13,7 +13,7 @@ require (
 	filippo.io/edwards25519 v1.2.0 // indirect
 	github.com/Masterminds/semver/v3 v3.5.0 // indirect
 	github.com/go-logr/logr v1.4.4 // indirect
-	github.com/go-sql-driver/mysql v1.10.2 // indirect
+	github.com/go-sql-driver/mysql v1.11.0 // indirect
 	github.com/go-task/slim-sprig/v3 v3.0.0 // indirect
 	github.com/google/go-cmp v0.7.0 // indirect
 	github.com/google/pprof v0.0.0-20261118010117-084b33a85f63 // indirect
